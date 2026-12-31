@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T04:58:46Z",
-  "sourceCommit": "4028adf0e28a73172558a9111bbd272fe5f95d0d",
+  "generatedAt": "2026-12-31T05:06:21Z",
+  "sourceCommit": "100348218f5832b9be49c8bd3b66a4bc72591f51",
   "templates": [
     {
       "name": "sl8-base",
@@ -383,14 +383,14 @@
     {
       "name": "sl8-marketing",
       "status": "active",
-      "currentVersion": "v20261231-045226",
+      "currentVersion": "v20261127-061621",
       "aliases": {
-        "versioned": "sl8-marketing:v20261231-045226",
+        "versioned": "sl8-marketing:v20261127-061621",
         "generic": "sl8-marketing"
       },
       "base": {
         "template": "sl8-video",
-        "version": "v20261231-040924"
+        "version": "v20261127-053314"
       },
       "packs": [
         {
@@ -440,14 +440,14 @@
     {
       "name": "sl8-motion",
       "status": "active",
-      "currentVersion": "v20261127-054933",
+      "currentVersion": "v20261231-042422",
       "aliases": {
-        "versioned": "sl8-motion:v20261127-054933",
+        "versioned": "sl8-motion:v20261231-042422",
         "generic": "sl8-motion"
       },
       "base": {
         "template": "sl8-image",
-        "version": "v20261127-052501"
+        "version": "v20261231-040036"
       },
       "packs": [
         {
@@ -705,14 +705,14 @@
     {
       "name": "sl8-video",
       "status": "active",
-      "currentVersion": "v20261231-040924",
+      "currentVersion": "v20261127-053314",
       "aliases": {
-        "versioned": "sl8-video:v20261231-040924",
+        "versioned": "sl8-video:v20261127-053314",
         "generic": "sl8-video"
       },
       "base": {
         "template": "sl8-image",
-        "version": "v20261231-040036"
+        "version": "v20261127-052501"
       },
       "packs": [
         {
@@ -800,14 +800,14 @@
     {
       "name": "sl8-web",
       "status": "active",
-      "currentVersion": "v20261127-062256",
+      "currentVersion": "v20261231-045918",
       "aliases": {
-        "versioned": "sl8-web:v20261127-062256",
+        "versioned": "sl8-web:v20261231-045918",
         "generic": "sl8-web"
       },
       "base": {
         "template": "sl8-motion",
-        "version": "v20261127-054933"
+        "version": "v20261231-042422"
       },
       "packs": [
         {
@@ -819,7 +819,7 @@
         },
         {
           "id": "web-suite",
-          "version": "1.1.2",
+          "version": "1.1.3",
           "description": "Web Studio's own layer on the Motion machine: ripgrep, the glTF Transform CLI and Lighthouse, the web toolchain (react, three, react-dom, vite, typescript, tailwindcss with its Vite plugin, zod, lucide-react, @tanstack/react-start) installed globally and pre-cached for an offline project install together with better-sqlite3, and the three Web workflow skills baked at registry versions (web-marketing-site, web-generation-app, web-3d-showcase). No router and no job workflow beyond them. Requires a GITHUB_TOKEN build env (registry read); blanked from the image ENV after install.",
           "provides": [
             "baked-skill-suite",
