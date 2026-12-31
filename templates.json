@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T06:31:36Z",
-  "sourceCommit": "1ca0a2c2ec6d6d586d206662cdc1b65cf64054db",
+  "generatedAt": "2026-12-31T04:00:02Z",
+  "sourceCommit": "a0ab526056df807c914eb5eb6fac0478d75936e0",
   "templates": [
     {
       "name": "sl8-base",
       "status": "active",
-      "currentVersion": "v20261127-043646",
+      "currentVersion": "v20261231-030808",
       "aliases": {
-        "versioned": "sl8-base:v20261127-043646",
+        "versioned": "sl8-base:v20261231-030808",
         "generic": "sl8-base"
       },
       "components": [
@@ -30,7 +30,7 @@
         },
         {
           "name": "@starthalo/sl8-agent",
-          "version": "0.3.0"
+          "version": "0.3.1"
         },
         {
           "name": "agency",
@@ -38,7 +38,7 @@
         },
         {
           "name": "@anthropic-ai/claude-code",
-          "version": "2.1.285"
+          "version": "2.1.357"
         },
         {
           "name": "pnpm",
