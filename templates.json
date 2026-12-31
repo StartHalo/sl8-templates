@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T04:46:43Z",
-  "sourceCommit": "007047e94989926419f5ba63c566824d6fbb8c97",
+  "generatedAt": "2026-12-31T04:51:52Z",
+  "sourceCommit": "bd2e0d1d4166a357474eb57cc8e144c3246d4278",
   "templates": [
     {
       "name": "sl8-base",
@@ -440,14 +440,14 @@
     {
       "name": "sl8-motion",
       "status": "active",
-      "currentVersion": "v20261231-042422",
+      "currentVersion": "v20261127-054933",
       "aliases": {
-        "versioned": "sl8-motion:v20261231-042422",
+        "versioned": "sl8-motion:v20261127-054933",
         "generic": "sl8-motion"
       },
       "base": {
         "template": "sl8-image",
-        "version": "v20261231-040036"
+        "version": "v20261127-052501"
       },
       "packs": [
         {
@@ -653,14 +653,14 @@
     {
       "name": "sl8-story",
       "status": "active",
-      "currentVersion": "v20261127-061137",
+      "currentVersion": "v20261231-044716",
       "aliases": {
-        "versioned": "sl8-story:v20261127-061137",
+        "versioned": "sl8-story:v20261231-044716",
         "generic": "sl8-story"
       },
       "base": {
         "template": "sl8-video",
-        "version": "v20261127-053314"
+        "version": "v20261231-040924"
       },
       "packs": [
         {
@@ -705,14 +705,14 @@
     {
       "name": "sl8-video",
       "status": "active",
-      "currentVersion": "v20261127-053314",
+      "currentVersion": "v20261231-040924",
       "aliases": {
-        "versioned": "sl8-video:v20261127-053314",
+        "versioned": "sl8-video:v20261231-040924",
         "generic": "sl8-video"
       },
       "base": {
         "template": "sl8-image",
-        "version": "v20261127-052501"
+        "version": "v20261231-040036"
       },
       "packs": [
         {
