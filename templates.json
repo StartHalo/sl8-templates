@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T04:00:02Z",
-  "sourceCommit": "a0ab526056df807c914eb5eb6fac0478d75936e0",
+  "generatedAt": "2026-12-31T04:08:49Z",
+  "sourceCommit": "b706d9f13908f5c24d021e63d8937c084dc64e78",
   "templates": [
     {
       "name": "sl8-base",
@@ -241,14 +241,14 @@
     {
       "name": "sl8-image",
       "status": "active",
-      "currentVersion": "v20261127-052501",
+      "currentVersion": "v20261231-040036",
       "aliases": {
-        "versioned": "sl8-image:v20261127-052501",
+        "versioned": "sl8-image:v20261231-040036",
         "generic": "sl8-image"
       },
       "base": {
         "template": "sl8-base",
-        "version": "v20261127-043646"
+        "version": "v20261231-030808"
       },
       "packs": [
         {
